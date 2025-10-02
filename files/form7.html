@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 7</title>
+</head>
+<body>
+    <a href="../index.html">Back to Home</a>
+    <hr>
+    <h1>ADDMISSION FORM</h1>
+    <form action="action.php" method="get"></form>
+    <table>
+        <tr>
+            <td>FIRST NAME</td>
+            <td><input type="text" name="firstname" size="25" maxlength="30">(max 30 characters a-z and A-Z)</td>
+        </tr>
+        <tr>
+            <td>LAST NAME</td>
+            <td><input type="text" name="lastname" size="25" maxlength="30">(max 30 characters a-z and A-Z)</td>
+        </tr>
+         <tr>
+            <td>DATE OF BIRTH</td>
+            <td><input type="date" name="birthdate";"></td>
+        </tr>
+        <tr>
+            <td>EMAIL ID</td>
+            <td><input type="email" name="email" size="25"></td>
+        </tr>
+        <tr>
+            <td>MOBILE NUMBER</td>
+            <td><input type="number" maxlength="10">(10 digits number)</td>
+        </tr>
+        <tr>
+            <td>GENDER</td>
+            <td>
+                <label for="m">Male</label><input type="radio" name="gender" id="m">
+                <label for="f">Female</label><input type="radio" name="gender" id="f">
+            </td>
+        </tr>
+        <tr>
+            <td>ADDRESS</td>
+            <td><textarea name="text" rows="5" cols="26"></textarea></td>
+        </tr>
+        <tr>
+            <td>CITY</td>
+            <td><input type="text" name="city" size="25" maxlength="30">(max 30 characters a-z and A-Z)</td>
+        </tr>
+        <tr>
+            <td>PIN CODE</td>
+            <td><input type="number" maxlength="6">(6 digits number)</td>
+        </tr>
+        <tr>
+            <td>STATE</td>
+            <td><input type="text" name="state" size="25" maxlength="30">(max 30 characters a-z and A-Z)</td>
+        </tr>
+        <tr>
+            <td>COUNTRY</td>
+            <td><input type="text" name="country" size="25"></td>
+        </tr> 
+        <tr>
+            <td>HOBBIES</td>
+            <td>
+                <label for="drawing">Drawing</label><input type="checkbox" id="drawing">
+                <label for="singing">Singing</label><input type="checkbox" id="singing">
+                <label for="dancing">Dancing</label><input type="checkbox" id="dancing">
+                <label for="sketching">Sketching</label><input type="checkbox" id="sketching">
+            </td>
+        </tr> 
+        <tr>
+            <td>QUALIFICATION</td>
+            <td>
+                <table border="1">
+                    <tr>
+                        <td>S.NO.</td>
+                        <td>Examination</td>
+                        <td>Board</td>
+                        <td>Percentage</td>
+                        <td>Year of Passing</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Class X</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Class XII</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Graduation</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Masters</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>COURSES<br>APPLIED FOR</td>
+            <td>
+                <label for="bca">BCA</label><input type="radio" id="bca">
+                <label for="bcom">B.Com</label><input type="radio" id="bcom">
+                <label for="bsc">B.Sc</label><input type="radio" id="bsc">
+                <label for="ba">B.A</label><input type="radio" id="ba">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" value="SUBMIT">
+                <input type="reset" value="RESET">
+            </td>
+        </tr>
+    </table>
+</body>
+</html
